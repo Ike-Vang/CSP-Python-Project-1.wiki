@@ -3,5 +3,4 @@ Welcome to the CSP-Python-Project-1 wiki!
 2. Decide on a topic
 3. Get an idea of what to do
 4. Code that stuff
-CODING PLANS
-1. ?
+5. ?
