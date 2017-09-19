@@ -3,4 +3,6 @@ Welcome to the CSP-Python-Project-1 wiki!
 2. Decide on a topic
 3. Get an idea of what to do
 4. Code that stuff
-5. ?
+5. Choose your own adventure
+6. Decide topic on topic
+7. CODE
