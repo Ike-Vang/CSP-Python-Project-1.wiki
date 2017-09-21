@@ -1,1 +1,1 @@
-This is the Choose your adventure Destiny Edition! 
+This is the Choose your adventure Destiny Edition! ![](bastard trollhool)
